@@ -5,7 +5,7 @@
   "description": "AI-powered platform that generates project requirements and transforms them into actionable tasks with intuitive workflows.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/presidio-oss/specif-ai"
+    "url": "https://github.com/anand-presidio/specif-ai-forked"
   },
   "scripts": {
     "changeset": "npx @changesets/cli",

@@ -7,8 +7,8 @@ We're excited you're interested in contributing to Specifai! This document outli
 1. Fork the repository on GitHub.
 2. Clone your fork locally:
    ```
-   git clone https://github.com/presidio-oss/specif-ai
-   cd https://github.com/presidio-oss/specif-ai
+   git clone https://github.com/anand-presidio/specif-ai-forked
+   cd specif-ai-forked
    ```
 3. To set up and run the application locally, follow the guides provided for:
    - Backend: [Backend setup guide](./backend/README.md)

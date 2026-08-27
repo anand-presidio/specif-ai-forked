@@ -1,8 +1,8 @@
 <div align="center">
   <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License" />
-  <img src="https://img.shields.io/github/issues/presidio-oss/specif-ai" alt="Issues" />
-  <img src="https://img.shields.io/github/stars/presidio-oss/specif-ai" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/presidio-oss/specif-ai" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/anand-presidio/specif-ai-forked" alt="Issues" />
+  <img src="https://img.shields.io/github/stars/anand-presidio/specif-ai-forked" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/anand-presidio/specif-ai-forked" alt="Forks" />
 </div>
 <br />
 <div align="center">
@@ -58,15 +58,15 @@ By simply providing a solution name, description, and tech stack details, Specif
 
 <img src="assets/img/specif-ai-welcome-page.png" alt="Welcome Page" width="900" />
 
-1. **Download the Specifai desktop application** from the [releases page](https://github.com/presidio-oss/specif-ai/releases).
+1. **Download the Specifai desktop application** from the [releases page](https://github.com/anand-presidio/specif-ai-forked/releases).
 2. **Start** the Desktop Application
 3. **Enter the Username and Working directory and get started!**
 
 ### 🧩 For Developers
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/presidio-oss/specif-ai.git
-   cd specif-ai
+   git clone https://github.com/anand-presidio/specif-ai-forked.git
+   cd specif-ai-forked
    ```
 2. **Set up the development environment**
    - [Electron Desktop Application Setup](./electron/README.md)
@@ -176,7 +176,7 @@ Specifai is a powerful desktop application built to streamline and organize your
 
 ## 🤝 Contributing
 
-To contribute to the project, start by exploring [open issues](https://github.com/presidio-oss/specif-ai/issues) or checking our [feature request board](https://github.com/presidio-oss/specif-ai/discussions/categories/feature-requests?discussions_q=is%3Aopen+category%3A%22Feature+Requests%22+sort%3Atop).
+To contribute to the project, start by exploring [open issues](https://github.com/anand-presidio/specif-ai-forked/issues) or checking our [feature request board](https://github.com/anand-presidio/specif-ai-forked/discussions/categories/feature-requests?discussions_q=is%3Aopen+category%3A%22Feature+Requests%22+sort%3Atop).
 
 Please read our [Contributing Guidelines](./CONTRIBUTING.md) for more details.
 
@@ -188,8 +188,8 @@ This project is licensed under the MIT License - see the [LICENSE](./LICENSE) fi
 
 Thanks to all contributors and users for their support and feedback.
 
-<a href="https://github.com/presidio-oss/specif-ai/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=presidio-oss/specif-ai" />
+<a href="https://github.com/anand-presidio/specif-ai-forked/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=anand-presidio/specif-ai-forked" />
 </a>
 
 ## 📧 Contact
